@@ -311,4 +311,5 @@ The placeholders in `public/images` are 1920×1080. Several moments push a
 single photograph to fill the screen, so supply real production frames at
 **2560px wide or better** or they will soften on a large display.
 #   w a r r i o r  
+ #   w a r r i o r  
  
