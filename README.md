@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WARRIORS ADVERTISEMENT
 
 A cinematic interactive portfolio for an advertising film production house.
@@ -313,3 +314,6 @@ single photograph to fill the screen, so supply real production frames at
 #   w a r r i o r  
  #   w a r r i o r  
  
+=======
+Test
+>>>>>>> 7e9f07e9f2146edcc3af5ef09c5c043fa1162cc9
